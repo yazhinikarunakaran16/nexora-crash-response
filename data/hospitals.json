@@ -1,0 +1,8 @@
+[
+  {"name": "SAMPLE Clinic 1 (City Center Primary Care)", "lat": 20.2985, "lng": 85.8290, "trauma": false, "source": "SAMPLE - replace with verified data"},
+  {"name": "SAMPLE Hospital 2 (Central Trauma Center)", "lat": 20.3050, "lng": 85.8500, "trauma": true, "source": "SAMPLE - replace with verified data"},
+  {"name": "SAMPLE Hospital 3 (East Highway Trauma Unit)", "lat": 20.2650, "lng": 85.8500, "trauma": true, "source": "SAMPLE - replace with verified data"},
+  {"name": "SAMPLE Clinic 4 (South Road Health Post)", "lat": 20.2600, "lng": 85.8250, "trauma": false, "source": "SAMPLE - replace with verified data"},
+  {"name": "SAMPLE Hospital 5 (West Bypass Trauma Care)", "lat": 20.2900, "lng": 85.7700, "trauma": true, "source": "SAMPLE - replace with verified data"},
+  {"name": "SAMPLE Hospital 6 (Outer Rural Trauma Center)", "lat": 20.1700, "lng": 85.7500, "trauma": true, "source": "SAMPLE - replace with verified data"}
+]

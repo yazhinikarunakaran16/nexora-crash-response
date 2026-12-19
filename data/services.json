@@ -1,0 +1,10 @@
+[
+  {"name": "SAMPLE Police Station 1 (City Center)", "category": "Police", "lat": 20.2990, "lng": 85.8260, "phone": null, "source": "SAMPLE - replace with verified data"},
+  {"name": "SAMPLE Police Station 2 (Highway Outpost)", "category": "Police", "lat": 20.2700, "lng": 85.8600, "phone": null, "source": "SAMPLE - replace with verified data"},
+  {"name": "SAMPLE Police Station 3 (West Bypass)", "category": "Police", "lat": 20.2950, "lng": 85.7800, "phone": null, "source": "SAMPLE - replace with verified data"},
+  {"name": "SAMPLE Fire Station 1 (Central)", "category": "Fire station", "lat": 20.3010, "lng": 85.8350, "phone": null, "source": "SAMPLE - replace with verified data"},
+  {"name": "SAMPLE Fire Station 2 (East)", "category": "Fire station", "lat": 20.2750, "lng": 85.8700, "phone": null, "source": "SAMPLE - replace with verified data"},
+  {"name": "SAMPLE Ambulance Base 1 (Central)", "category": "Ambulance base", "lat": 20.3040, "lng": 85.8420, "phone": null, "source": "SAMPLE - replace with verified data"},
+  {"name": "SAMPLE Ambulance Base 2 (South)", "category": "Ambulance base", "lat": 20.2550, "lng": 85.8200, "phone": null, "source": "SAMPLE - replace with verified data"},
+  {"name": "SAMPLE Ambulance Base 3 (Rural Highway)", "category": "Ambulance base", "lat": 20.1900, "lng": 85.7600, "phone": null, "source": "SAMPLE - replace with verified data"}
+]
